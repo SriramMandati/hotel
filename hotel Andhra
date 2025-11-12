@@ -1,0 +1,56 @@
+<!-- index.html: Hotel Home & Menu -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Grand Example Hotel</h1>
+        <nav>
+            <a href="menu.html">Menu</a>
+            <a href="login.html">Login</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+    <main>
+        <section id="hotel-welcome">
+            <h2>Welcome to Grand Example Hotel</h2>
+            <p>Enjoy our exclusive dining experience!</p>
+        </section>
+    </main>
+</body>
+</html>
+<!-- menu.html: Menu Card Example -->
+<body>
+    <div class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-item">
+            <span>Paneer Tikka</span>
+            <span>$10</span>
+            <button onclick="addToCart('Paneer Tikka', 10)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <span>Chicken Curry</span>
+            <span>$12</span>
+            <button onclick="addToCart('Chicken Curry', 12)">Add to Cart</button>
+        </div>
+        <!-- Add more item blocks here -->
+    </div>
+    <script src="cart.js"></script>
+</body>
+<!-- login.html: User Login -->
+<form action="/api/login" method="POST">
+    <h2>Login</h2>
+    <label>
+        Email:
+        <input type="email" name="email" required/>
+    </label>
+    <label>
+        Password:
+        <input type="password" name="password" required/>
+    </label>
+    <button type="submit">Login</button>
+</form>
